@@ -1,0 +1,16 @@
+// src/utils/formatters.js
+export const formatDate = (dateString) => {
+  if (!dateString) return '';
+  const date = new Date(dateString);
+  return date.toLocaleString(undefined, {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+};
+
+export const formatSpeed = (speed) => {
+  return typeof speed === 'number' ? speed.toFixed(2) : speed;
+};
